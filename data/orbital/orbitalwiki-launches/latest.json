@@ -1,6 +1,6 @@
 {
-  "dataset_id": "orbitalwiki-launches-2026-11-23",
-  "retrieved_at": "2026-11-23T07:44:15+00:00",
+  "dataset_id": "orbitalwiki-launches-2026-11-30",
+  "retrieved_at": "2026-11-30T07:45:37+00:00",
   "source": {
     "name": "OrbitalWiki public read-only API",
     "url": "https://www.orbitalwiki.com/api/v1/launches",
@@ -9,11 +9,47 @@
   "record_type": "launch catalogue metadata; not orbital ephemerides",
   "payload": {
     "object": "list",
-    "generated_at": "2026-11-23T07:44:17.090Z",
-    "count": 2014,
-    "newest_launch_date": "2026-11-20",
+    "generated_at": "2026-11-30T07:45:38.060Z",
+    "count": 2020,
+    "newest_launch_date": "2026-11-27",
     "note": "Launches derived from the COSPAR international designator prefix shared by their objects. Vehicle and launch site are not carried, because this catalog does not hold them.",
     "data": [
+      {
+        "launch_id": "2026-269",
+        "object_count": 1,
+        "earliest_launch_date": "2026-11-27",
+        "url": "https://www.orbitalwiki.com/launches/2026-269"
+      },
+      {
+        "launch_id": "2026-268",
+        "object_count": 1,
+        "earliest_launch_date": "2026-11-27",
+        "url": "https://www.orbitalwiki.com/launches/2026-268"
+      },
+      {
+        "launch_id": "2026-267",
+        "object_count": 3,
+        "earliest_launch_date": "2026-11-26",
+        "url": "https://www.orbitalwiki.com/launches/2026-267"
+      },
+      {
+        "launch_id": "2026-266",
+        "object_count": 1,
+        "earliest_launch_date": "2026-11-25",
+        "url": "https://www.orbitalwiki.com/launches/2026-266"
+      },
+      {
+        "launch_id": "2026-264",
+        "object_count": 36,
+        "earliest_launch_date": "2026-11-24",
+        "url": "https://www.orbitalwiki.com/launches/2026-264"
+      },
+      {
+        "launch_id": "2026-263",
+        "object_count": 1,
+        "earliest_launch_date": "2026-11-24",
+        "url": "https://www.orbitalwiki.com/launches/2026-263"
+      },
       {
         "launch_id": "2026-260",
         "object_count": 9,
@@ -46,7 +82,7 @@
       },
       {
         "launch_id": "2026-254",
-        "object_count": 3,
+        "object_count": 4,
         "earliest_launch_date": "2026-11-11",
         "url": "https://www.orbitalwiki.com/launches/2026-254"
       },
